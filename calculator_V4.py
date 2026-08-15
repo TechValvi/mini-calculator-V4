@@ -9,6 +9,14 @@ def div(x, y):
     if y==0:
         raise ZeroDivisionError ("\033[92mDivision dy ZERO ix not allawed\033[0m")
     return x / y
+#=============== :: Author Information :: ======================#
+def author_info():
+    print ("\033[95m=\033[0m"*20,"\033[95mAuthor Information\033[0m","\033[95m=\033[0m"*20)
+    print("\033[95mName\t \t:\033[0m", "\033[95mTechvalvi _Shailesh_Valvi\033[0m")
+    print("\033[95mCoded In\t:\033[0m","\033[95mPython\033[0m")
+    print("\033[95mProgram\t \t:\033[0m", "\033[95mMini Calculator V4\033[0m")
+    print("\033[95mGitHub\t \t: https://github.com/TechValvi\033[0m")
+    print("\033[95mVersion\t \t: 4.0 \033[0m")
 #=============== :: Save History :: ======================#
 def save_history(text): 
     with open("history.txt", "a") as file:
@@ -34,6 +42,8 @@ symbols = {
 def draw_line():
     print ("*" *43)
 def menu():
+        author_info()
+        draw_line()
         #=============== :: Menu :: ======================#
         print("1. For Addition") 
         print("2. For Subtraction") 
